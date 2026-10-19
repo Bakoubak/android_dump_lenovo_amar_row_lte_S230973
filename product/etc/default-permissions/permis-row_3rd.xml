@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<exceptions>
+    <exception package="com.lenovo.lsf.device">
+        <permission name="android.permission.READ_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="false"></permission>
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="false"></permission>
+    </exception>
+
+    <exception package="com.claroColombia.contenedor">
+        <permission name="android.permission.RECEIVE_ADM_MESSAGE" fixed="false"></permission>
+        <permission name="android.permission.VIBRATE" fixed="false"></permission>
+        <permission name="android.permission.GET_TASKS" fixed="false"></permission>
+        <permission name="android.permission.UA_DATA" fixed="false"></permission>
+        <permission name="android.permission.RECEIVE_BOOT_COMPLETED" fixed="false"></permission>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.INSTALL_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.CONNECTIVITY_INTERNAL" fixed="false"></permission>
+        <permission name="android.permission.ACCESS_WIFI_STATE" fixed="false"></permission>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.ACCESS_NETWORK_STATE" fixed="false"></permission>
+        <permission name="android.permission.INTERNET" fixed="false"></permission>
+        <permission name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" fixed="false"></permission>
+        <permission name="android.permission.WRITE_SETTINGS" fixed="false"></permission>
+        <permission name="com.android.launcher.permission.INSTALL_SHORTCUT" fixed="false"></permission>
+        <permission name="com.android.launcher.permission.UNINSTALL_SHORTCUT" fixed="false"></permission>
+        <permission name="android.permission.REQUEST_INSTALL_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.REQUEST_DELETE_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.DELETE_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.BIND_JOB_SERVICE" fixed="false"></permission>
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" fixed="false"></permission>
+        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" fixed="false"></permission>
+        <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" fixed="false"></permission>
+        <permission name="android.permission.STATUS_BAR" fixed="false"></permission>
+    </exception>
+
+    <exception package="com.telcel.contenedor">
+        <permission name="android.permission.RECEIVE_ADM_MESSAGE" fixed="false"></permission>
+        <permission name="android.permission.VIBRATE" fixed="false"></permission>
+        <permission name="android.permission.GET_TASKS" fixed="false"></permission>
+        <permission name="android.permission.UA_DATA" fixed="false"></permission>
+        <permission name="android.permission.RECEIVE_BOOT_COMPLETED" fixed="false"></permission>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.INSTALL_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.CONNECTIVITY_INTERNAL" fixed="false"></permission>
+        <permission name="android.permission.ACCESS_WIFI_STATE" fixed="false"></permission>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.ACCESS_NETWORK_STATE" fixed="false"></permission>
+        <permission name="android.permission.INTERNET" fixed="false"></permission>
+        <permission name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" fixed="false"></permission>
+        <permission name="android.permission.WRITE_SETTINGS" fixed="false"></permission>
+        <permission name="com.android.launcher.permission.INSTALL_SHORTCUT" fixed="false"></permission>
+        <permission name="com.android.launcher.permission.UNINSTALL_SHORTCUT" fixed="false"></permission>
+        <permission name="android.permission.REQUEST_INSTALL_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.REQUEST_DELETE_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.DELETE_PACKAGES" fixed="false"></permission>
+        <permission name="android.permission.BIND_JOB_SERVICE" fixed="false"></permission>
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" fixed="false"></permission>
+        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" fixed="false"></permission>
+        <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" fixed="false"></permission>
+        <permission name="android.permission.STATUS_BAR" fixed="false"></permission>
+    </exception>
+
+    <exception package="co.sitic.pp">
+        <permission name="android.permission.ACCESS_NETWORK_STATE" fixed="false"></permission>
+        <permission name="android.permission.INTERNET" fixed="false"></permission>
+        <permission name="android.permission.CALL_PHONE" fixed="false"></permission>
+        <permission name="android.permission.RECEIVE_BOOT_COMPLETED" fixed="false"></permission>
+        <permission name="android.permission.ACCESS_WIFI_STATE" fixed="false"></permission>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.EXPAND_STATUS_BAR" fixed="false"></permission>
+        <permission name="android.permission.WAKE_LOCK" fixed="false"></permission>
+        <permission name="android.permission.RECEIVE_SMS" fixed="false"></permission>
+        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" fixed="false"></permission>
+        <permission name="android.permission.REORDER_TASKS" fixed="false"></permission>
+        <permission name="android.permission.WRITE_SETTINGS" fixed="false"></permission>
+        <permission name="android.permission.MODIFY_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" fixed="false"></permission>
+        <permission name="android.permission.CALL_PRIVILEGED" fixed="false"></permission>
+        <permission name="android.permission.RECEIVE_EMERGENCY_BROADCAST" fixed="false"></permission>
+        <permission name="android.permission.REAL_GET_TASKS" fixed="false"></permission>
+    </exception>
+</exceptions>
+
+
